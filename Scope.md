@@ -1,0 +1,1 @@
+PCI DSS covers all people, processes, and technologies that store, process, or transmit cardholder or sensitive authentication data. This includes components connected to the cardholder data environment. And, it includes components that impact the security of the cardholder data environment.
